@@ -11,8 +11,9 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
         - 'astral-sh/setup-uv@v10.4.2'
-    '.github/workflows/verify-lockfile.yml':
+    '.github/workflows/workflow-lint.yml':
         - 'actions/checkout@v7.0.1'
+        - 'astral-sh/setup-uv@v10.4.2'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
