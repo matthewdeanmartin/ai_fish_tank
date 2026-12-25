@@ -27,6 +27,8 @@ dependencies = [
 ]
 
 [project.urls]
+Documentation = "https://github.com/matthewdeanmartin/ai_fish_tank#readme"
+Homepage = "https://matthewdeanmartin.github.io/ai_fish_tank/"
 "Bug Tracker" = "https://github.com/matthewdeanmartin/ai_fish_tank/issues"
 "Change Log" = "https://github.com/matthewdeanmartin/ai_fish_tank/blob/main/CHANGELOG.md"
 
